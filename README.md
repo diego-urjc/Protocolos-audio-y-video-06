@@ -1,12 +1,3 @@
-06 Final
+# Objetivo
 
-Repositorio de plantilla para la práctica 6 (proyecto final) de PTAVI.
-Recuerda que antes de empezar a trabajar con esta practica deberías realizar un
-fork de este repositorio, con lo que crearás un nuevo repositorio en tu cuenta,
-cuyos contenidos serán una copia de los de este.
-Luego tendrás que clonar ese repositorio para tener una copia local con
-la que podrás trabajar. No olvides luego hacer commits frecuentes, y
-sincronizarlos con el servidor (git push) antes de la fecha de entrega
-final de la práctica. Recuerda también que para que pueda ser corregido, el
-repositorio deberá ser público a partir de la fecha de entrega.
-Enunciado de esta práctica.
+Este proyecto tiene como objetivo implementar un servicio distribuido de transmisión de audio y video, utilizando WebRTC. En su parte más básica, será fundamentalmente un servicio de streaming, donde un conjunto de clientes ofrecerán videos que podrán ser vistos desde navegadores, utilizando un servidor "central" para que los servidores puedan ofrecer los videos que transmiten, entre los que envían los clientes. Este servidor central funcionará también como servidor de señalización.
